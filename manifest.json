@@ -1,0 +1,11 @@
+{
+  "display_name": "角色开场简介",
+  "loading_order": 10,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "ChatGPT",
+  "version": "1.0.0",
+  "homePage": "https://github.com/SillyTavern/SillyTavern"
+}

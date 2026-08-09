@@ -1,0 +1,46 @@
+#cpi_overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,.62);
+    padding: 18px;
+    box-sizing: border-box;
+}
+#cpi_box {
+    width: min(680px, 94vw);
+    max-height: 82vh;
+    overflow: auto;
+    padding: 24px;
+    border-radius: 14px;
+    box-sizing: border-box;
+    background: var(--SmartThemeBlurTintColor, #202126);
+    color: var(--SmartThemeBodyColor, #eee);
+    box-shadow: 0 18px 60px rgba(0,0,0,.5);
+}
+#cpi_title {
+    font-size: 1.35em;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+#cpi_content {
+    line-height: 1.8;
+    word-break: break-word;
+}
+#cpi_close {
+    width: 100%;
+    margin-top: 20px;
+}
+#cpi_settings textarea {
+    width: 100%;
+    box-sizing: border-box;
+}
+.cpi_row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
